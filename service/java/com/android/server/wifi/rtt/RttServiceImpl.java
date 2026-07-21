@@ -1172,7 +1172,7 @@ public class RttServiceImpl extends IWifiRttManager.Stub {
             } else if (mProximityRangingRandomizedMacAddress != null) {
                 try {
                     callback.onResult(mProximityRangingRandomizedMacAddress);
-                } catch (RemoteException e) {
+                } catch (Exception e) {
                     Log.e(TAG, "onResult: remote exception -- " + e);
                 }
             }
@@ -1417,7 +1417,7 @@ public class RttServiceImpl extends IWifiRttManager.Stub {
                 try {
                     mProximityDetectionMacAddressCallbacks.getBroadcastItem(i).onResult(
                             macAddress);
-                } catch (RemoteException e) {
+                } catch (Exception e) {
                     Log.e(TAG, "onResult: remote exception -- " + e);
                 }
             }
