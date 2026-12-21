@@ -1798,8 +1798,8 @@ public class WifiEnterpriseConfig implements Parcelable {
 
     /**
      * Sanitize credentials by conditionalizing the app-installed flags based on raw certs.
+     * @hide
      */
-    @Hide
     public void sanitizeCredentials() {
         mIsAppInstalledCaCert = (mCaCerts != null && mCaCerts.length > 0);
         mIsAppInstalledDeviceKeyAndCert = (mClientPrivateKey != null
